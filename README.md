@@ -62,10 +62,21 @@ pip install tensorflow keras-flops scikit-learn numpy scapy psutil
 ```
 
 ---
-
 ## 📄 Citation
 
-A preprint is under review at arXiv. The citation will be added here once it is announced.
+If you use RepTC in your research, please cite:
+
+A. Chehade, E. Ragusa, P. Gastaldo, and R. Zunino, "RepTC: Representation-Aware Optimization for Efficient Traffic Classification on Edge IoT Devices," *IEEE Transactions on Network and Service Management*, 2026, doi: [10.1109/TNSM.2026.3763387](https://doi.org/10.1109/TNSM.2026.3763387).
+
+```bibtex
+@article{chehade2026reptc,
+  author  = {Chehade, Adel and Ragusa, Edoardo and Gastaldo, Paolo and Zunino, Rodolfo},
+  title   = {{RepTC}: Representation-Aware Optimization for Efficient Traffic Classification on Edge {IoT} Devices},
+  journal = {IEEE Transactions on Network and Service Management},
+  year    = {2026},
+  doi     = {10.1109/TNSM.2026.3763387}
+}
+```
 
 Related work from the same group: [ProtectIT_Unige](https://github.com/SEAlab-unige/ProtectIT_Unige), hardware-aware architecture search for encrypted traffic classification under a fixed input representation.
 
